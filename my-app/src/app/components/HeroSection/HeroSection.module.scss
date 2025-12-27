@@ -1,0 +1,160 @@
+.filterBar {
+    @apply flex items-center justify-center gap-14 pt-6 mr-20;
+  }
+
+  .filterItem {
+    @apply p-[1px] rounded-[6px]
+      bg-[linear-gradient(90deg,#ff2b00_0%,#ff7a00_30%,#ffe600_60%,#579900_100%)];
+
+    .filterTrigger {
+      @apply w-[16.75rem]
+        bg-black
+        border-0
+        rounded-md
+        px-3
+        py-2
+        text-white
+        flex
+        items-center
+        justify-between;
+    }
+
+    .filterValue {
+      @apply text-white;
+
+      > span[data-placeholder] {
+        @apply text-white opacity-100;
+      }
+    }
+
+    svg {
+      @apply text-white opacity-100;
+    }
+
+    .filterDropdown {
+      @apply bg-black text-white;
+    }
+  }
+
+  .heroContent {
+    @apply flex justify-between items-start;
+  }
+
+  .actionList {
+    @apply flex flex-col gap-6 items-start;
+  }
+
+  .actionButton {
+    @apply flex items-center justify-between
+      w-[230px] h-9
+      pr-[0.8rem]
+      text-white font-medium
+      cursor-pointer
+      transition-all duration-200
+      rounded-[0.3rem]
+      bg-[linear-gradient(90deg,#8b2cff_0%,#ff006a_100%)]
+      shadow-[0_0_20px_rgba(255,0,150,0.35)];
+
+    &:hover {
+      @apply translate-x-1
+        shadow-[0_0_30px_rgba(255,0,150,0.6)];
+    }
+
+    &.actionButtonOutlined {
+      @apply rounded-full;
+    }
+
+    .actionIcon {
+      @apply w-7 h-7 rounded-full
+        flex items-center justify-center
+        text-sm;
+    }
+
+    .actionText {
+      @apply flex-1 text-center text-lg;
+    }
+
+    .actionArrow {
+      @apply text-xl opacity-90;
+    }
+  }
+
+  .processTimeline {
+    @apply flex flex-col gap-6 relative;
+  }
+
+  .processStep {
+    @apply flex items-start gap-4 relative;
+
+    &::before {
+      @apply content-['']
+        absolute
+        left-[15px]
+        top-[33px]
+        w-1
+        h-[calc(100%+12px)]
+        bg-[linear-gradient(to_bottom,#ff2b00,#ff006a,transparent)];
+    }
+
+    &:last-child::before {
+      @apply hidden;
+    }
+
+    .processIcon {
+      @apply w-9 h-9
+        rounded-full
+        flex items-center justify-center
+        text-white text-base
+        flex-shrink-0
+        bg-red-500;
+    }
+
+    .processContent {
+      h4 {
+        @apply text-purple-400 text-xl font-semibold mb-1;
+      }
+
+      p {
+        @apply text-neutral-200 text-xs leading-snug max-w-[260px];
+      }
+    }
+  }
+
+  .storeLinks {
+    @apply flex items-center justify-center gap-6 pt-16;
+  }
+
+  .storeButton {
+    @apply flex items-center gap-3
+      px-4 py-2
+      bg-black
+      border border-neutral-600
+      rounded-lg
+      text-white
+      transition-all duration-200;
+
+    &:hover {
+      @apply border-[#00b4ff]
+        shadow-[0_0_12px_rgba(0,180,255,0.5)]
+        -translate-y-[2px];
+    }
+
+    .storeIcon {
+      @apply w-9 h-9
+        flex items-center justify-center
+        text-xl;
+    }
+
+    .storeText {
+      @apply flex flex-col leading-tight;
+
+      .storeSubtitle {
+        @apply text-[10px] opacity-80 uppercase tracking-wide;
+      }
+
+      .storeTitle {
+        @apply text-base font-semibold;
+      }
+    }
+  }
+

@@ -1,0 +1,45 @@
+.header_logo {
+  @apply w-44;
+}
+
+.header_nav {
+  @apply flex items-center justify-between py-1 px-2 mr-16 mt-4 rounded-[0.4rem] border border-[rgba(59,130,246,0.3)];
+}
+
+.header_menue {
+  @apply flex gap-[1.8rem] items-center;
+}
+
+.header_list_list1 {
+  a {
+    @apply flex
+    text-white
+    items-center
+    gap-[0.2rem]
+    px-[1rem]
+    py-[0.4rem]
+    rounded-[0.3rem]
+    text-[0.9rem]
+    bg-[linear-gradient(264.07deg,#ec095e_-0.12%,#9a32fc_96.91%)];
+  }
+}
+.header_list {
+  a {
+    @apply flex
+    items-center
+    justify-center
+    gap-[0.4rem]
+    rounded-[0.3rem]
+    text-[rgba(196,103,242,1)]
+    underline
+    underline-offset-[0.5rem]
+    text-[0.9rem];
+  }
+}
+
+.header_menue li:last-child a {
+  text-decoration: none;
+}
+.header_list_btn {
+  @apply flex items-center gap-[0.5rem] rounded-[0.3rem] text-[1rem] text-white bg-gradient-to-tr from-[#ec095e] to-[#9a32fc] py-[0.4rem] px-[1.2rem] mt-4;
+}

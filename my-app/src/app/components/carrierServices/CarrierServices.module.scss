@@ -1,0 +1,6 @@
+.JobSliderBtns {
+  @apply flex items-center justify-between px-16 pt-9;
+  .JobSliderBtn {
+    @apply flex items-center gap-2  text-white  bg-[linear-gradient(90deg,#8b2cff_0%,#ff006a_100%)] rounded-[0.2rem] py-2 px-2 text-[1rem];
+  }
+}

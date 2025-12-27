@@ -1,0 +1,56 @@
+.sliderWrapper {
+  @apply w-full overflow-hidden py-10;
+
+  .slide {
+    @apply w-auto;
+  }
+
+  .card {
+    @apply relative w-[300px] h-[180px]
+           overflow-hidden
+           border-2 border-white
+           bg-black
+           rounded-tl-[40px] rounded-tr-none
+           rounded-bl-none rounded-br-[40px];
+
+    .image {
+      @apply object-cover;
+    }
+
+    /* 🔥 TOP LABEL — NO GAP, NO GLASS */
+    .topLabel {
+      @apply absolute top-0 left-0 w-full
+             flex items-center gap-3
+             bg-black/45
+             text-white font-medium
+             px-6 py-4
+             rounded-tl-[40px] rounded-tr-none
+             rounded-bl-none rounded-br-[28px];
+
+      .icon {
+        @apply text-lg flex items-center;
+      }
+
+      .title {
+        @apply text-base leading-none;
+      }
+    }
+
+    /* 🔥 BOTTOM BAR — SIMPLE OVERLAY */
+    .bottomBar {
+      @apply absolute bottom-0 left-0 right-0
+             flex items-center justify-between
+             bg-black/45
+             px-6 py-4 rounded-tl-[40px] rounded-tr-none
+             rounded-bl-none rounded-br-[28px];
+
+      span {
+        @apply text-base text-white;
+      }
+
+      strong {
+        @apply text-2xl font-semibold text-yellow-400;
+      }
+    }
+  }
+}
